@@ -37,7 +37,8 @@
     if (event.target && event.target.id === 'contact-form') {
       send('contact_form_whatsapp_open', {
         form_id: 'contact-form',
-        project_type: (event.target.querySelector('[name="project"]')?.value || '').trim(),\n        customer_type: (event.target.querySelector('[name="customer_type"]')?.value || '').trim()
+        project_type: (event.target.querySelector('[name="project"]')?.value || '').trim(),
+        customer_type: (event.target.querySelector('[name="customer_type"]')?.value || '').trim()
       });
     }
   }, true);
