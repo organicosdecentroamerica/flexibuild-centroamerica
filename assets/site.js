@@ -1,3 +1,17 @@
+/* Image loading policy: preserve every source and layout while avoiding
+   synchronous image decoding and eagerly fetching below-the-fold images. */
+(()=> {
+  const images = document.querySelectorAll('img');
+  images.forEach((img, index) => {
+    if (!img.hasAttribute('decoding')) img.decoding = 'async';
+    if (img.hasAttribute('loading')) return;
+    if (img.getAttribute('fetchpriority') === 'high') return;
+    const rect = img.getBoundingClientRect();
+    const isInitiallyVisible = rect.width > 0 && rect.height > 0 &&
+      rect.top < window.innerHeight * 1.5 && rect.bottom > 0;
+    if (!isInitiallyVisible && index > 0) img.loading = 'lazy';
+  });
+})();
 /* GA4: medición de interacciones comerciales. No genera page_view para evitar duplicados con GTM. */
 (()=> {
   const measurementId = 'G-BEVKBV6H9N';
