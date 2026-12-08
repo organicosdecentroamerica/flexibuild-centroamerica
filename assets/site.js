@@ -257,3 +257,51 @@ if(footer&&!footer.querySelector('#redes-sociales')){
   });
 })();
 // Footer labels follow the page language.
+
+/* Botón flotante de WhatsApp: contacto directo con identificación de página y medición GA4 existente. */
+/* Botón flotante de WhatsApp: contacto directo con identificación de página y medición GA4 existente. */
+(()=>{
+  if(document.querySelector('.flexibuild-whatsapp-float'))return;
+
+  const isEnglish=(document.documentElement.lang||'').toLowerCase().startsWith('en');
+  const pageTitle=(document.querySelector('h1')?.textContent||document.title||'FlexiBuild Centroamérica').replace(/\\s+/g,' ').trim();
+  const pageUrl=window.location.origin+window.location.pathname;
+  const message=isEnglish
+    ? 'Hello, I would like more information about '+pageTitle+'. I am contacting you from your website: '+pageUrl
+    : 'Hola, me gustaría recibir más información sobre '+pageTitle+'. Les contacto desde su sitio web: '+pageUrl;
+  const label=isEnglish?'WhatsApp — contact FlexiBuild about this page':'WhatsApp — consultar a FlexiBuild sobre esta página';
+
+  const link=document.createElement('a');
+  link.className='flexibuild-whatsapp-float';
+  link.href='https://wa.me/50581560033?text='+encodeURIComponent(message);
+  link.target='_blank';
+  link.rel='noopener noreferrer';
+  link.setAttribute('aria-label',label);
+  link.setAttribute('title',isEnglish?'Chat with FlexiBuild on WhatsApp':'Escríbanos por WhatsApp');
+  link.innerHTML='<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.02 3.2A12.72 12.72 0 0 0 5.1 22.45L3.35 28.8l6.5-1.7A12.75 12.75 0 1 0 16.02 3.2Zm0 23.2c-1.98 0-3.91-.53-5.6-1.54l-.4-.24-3.86 1.01 1.03-3.76-.26-.42a10.43 10.43 0 1 1 9.09 4.95Zm5.72-7.82c-.31-.16-1.83-.9-2.11-1-.28-.1-.49-.16-.7.16-.2.31-.8 1-.98 1.2-.18.2-.36.23-.67.08-.31-.16-1.3-.48-2.47-1.52-.91-.81-1.52-1.82-1.7-2.13-.18-.31-.02-.48.14-.63.14-.14.31-.36.47-.54.16-.18.21-.31.31-.52.1-.2.05-.39-.03-.54-.08-.16-.7-1.68-.96-2.3-.25-.6-.51-.52-.7-.53h-.6c-.2 0-.54.08-.82.39-.28.31-1.08 1.05-1.08 2.57s1.1 2.98 1.25 3.19c.15.2 2.16 3.3 5.23 4.63.73.32 1.3.51 1.75.65.74.24 1.41.2 1.94.12.59-.09 1.83-.75 2.09-1.48.26-.73.26-1.35.18-1.48-.08-.13-.28-.2-.59-.36Z"/></svg>';
+  document.body.appendChild(link);
+
+  if(!document.querySelector('#flexibuild-whatsapp-float-style')){
+    const style=document.createElement('style');
+    style.id='flexibuild-whatsapp-float-style';
+    style.textContent=`
+      .flexibuild-whatsapp-float{
+        position:fixed;right:22px;bottom:22px;z-index:1000;
+        display:grid;place-items:center;width:56px;height:56px;
+        border:0;border-radius:50%;background:#25D366;color:#fff;
+        box-shadow:0 3px 14px rgba(0,0,0,.22);
+        text-decoration:none;transition:transform .18s ease,box-shadow .18s ease;
+        -webkit-tap-highlight-color:transparent;
+      }
+      .flexibuild-whatsapp-float svg{display:block;width:31px;height:31px}
+      .flexibuild-whatsapp-float:hover{transform:translateY(-2px);box-shadow:0 5px 18px rgba(0,0,0,.27)}
+      .flexibuild-whatsapp-float:focus-visible{outline:3px solid #102a43;outline-offset:4px}
+      @media(max-width:760px){
+        .flexibuild-whatsapp-float{right:16px;bottom:max(16px,env(safe-area-inset-bottom));width:54px;height:54px}
+        .flexibuild-whatsapp-float svg{width:30px;height:30px}
+      }
+      @media(prefers-reduced-motion:reduce){.flexibuild-whatsapp-float{transition:none}}
+    `;
+    document.head.appendChild(style);
+  }
+})();
