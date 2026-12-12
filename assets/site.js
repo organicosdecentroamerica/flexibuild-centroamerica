@@ -305,3 +305,35 @@ if(footer&&!footer.querySelector('#redes-sociales')){
     document.head.appendChild(style);
   }
 })();
+
+
+/* Botón volver arriba global · navegación accesible en páginas extensas. */
+(()=>{
+  if(document.querySelector('.flexibuild-back-to-top'))return;
+  const isEnglish=(document.documentElement.lang||'').toLowerCase().startsWith('en');
+  const button=document.createElement('button');
+  button.type='button';
+  button.className='flexibuild-back-to-top';
+  button.setAttribute('aria-label',isEnglish?'Back to top':'Volver al inicio de la página');
+  button.title=isEnglish?'Back to top':'Volver arriba';
+  button.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  button.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+  document.body.appendChild(button);
+  const update=()=>button.classList.toggle('is-visible',window.scrollY>420);
+  window.addEventListener('scroll',update,{passive:true});
+  update();
+  if(!document.querySelector('#flexibuild-back-to-top-style')){
+    const style=document.createElement('style');
+    style.id='flexibuild-back-to-top-style';
+    style.textContent=`
+      .flexibuild-back-to-top{position:fixed;right:24px;bottom:94px;z-index:999;display:grid;place-items:center;width:48px;height:48px;border:1px solid #d7e0e8;border-radius:50%;background:#102a43;color:#fff;box-shadow:0 3px 14px rgba(0,0,0,.2);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease,visibility .2s ease}
+      .flexibuild-back-to-top.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
+      .flexibuild-back-to-top svg{width:23px;height:23px}
+      .flexibuild-back-to-top:hover{background:#e66b2e}
+      .flexibuild-back-to-top:focus-visible{outline:3px solid #e66b2e;outline-offset:3px}
+      @media(max-width:760px){.flexibuild-back-to-top{right:19px;bottom:82px;width:46px;height:46px}}
+      @media(prefers-reduced-motion:reduce){.flexibuild-back-to-top{transition:none}}
+    `;
+    document.head.appendChild(style);
+  }
+})();
