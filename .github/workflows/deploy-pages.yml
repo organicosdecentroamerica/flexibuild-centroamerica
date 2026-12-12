@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload website files
@@ -33,3 +35,32 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify Bing through IndexNow
+        env:
+          INDEXNOW_KEY: 3fe9e5b705bf4a849fd9a65d177d50b8
+          INDEXNOW_KEY_LOCATION: https://www.flexibuild.site/3fe9e5b705bf4a849fd9a65d177d50b8.txt
+          BEFORE_SHA: ${{ github.event.before }}
+          CURRENT_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${BEFORE_SHA}" || "${BEFORE_SHA}" =~ ^0+$ ]]; then
+            echo "No previous commit SHA; skipping automatic URL discovery."
+            exit 0
+          fi
+
+          mapfile -t URLS < <(
+            git diff --name-only "${BEFORE_SHA}" "${CURRENT_SHA}"               | grep -E '(^|/)([^/]+\.html|sitemap\.xml|robots\.txt)$'               | while IFS= read -r file; do
+                  printf 'https://www.flexibuild.site/%s\n' "${file}"
+                done
+          )
+
+          if [ "${#URLS[@]}" -eq 0 ]; then
+            echo "No changed HTML, sitemap, or robots URLs to submit."
+            exit 0
+          fi
+
+          URL_JSON=$(printf '%s\n' "${URLS[@]}" | jq -R . | jq -s .)
+          PAYLOAD=$(jq -n             --arg host "www.flexibuild.site"             --arg key "${INDEXNOW_KEY}"             --arg keyLocation "${INDEXNOW_KEY_LOCATION}"             --argjson urlList "${URL_JSON}"             '{host:$host,key:$key,keyLocation:$keyLocation,urlList:$urlList}')
+
+          curl --fail --silent --show-error             -H "Content-Type: application/json; charset=utf-8"             -X POST "https://www.bing.com/indexnow"             --data "${PAYLOAD}"
+          echo "IndexNow notification submitted for ${#URLS[@]} changed URLs."
