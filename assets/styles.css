@@ -749,6 +749,6 @@ dialog.gallery-lightbox::backdrop{background:rgba(5,14,24,.88)}
 @media(max-width:600px){.audience-routing{padding:20px 16px}.audience-routing-grid{grid-template-columns:1fr}.audience-route{padding:17px}}
 
 /* Responsive portrait video for the Better Block ICF homepage feature */
-.home-icf-video{display:flex;justify-content:center;align-items:center;width:100%;min-height:250px;margin:-32px -28px 22px;padding:18px 16px;background:#e8eef2;box-sizing:content-box;width:calc(100% + 56px)}
+.home-icf-video{display:flex;justify-content:center;align-items:center;min-height:250px;margin:-32px -28px 22px;padding:18px 16px;background:#e8eef2;box-sizing:border-box;width:calc(100% + 56px)}
 .home-icf-video iframe{display:block;width:min(100%,225px);aspect-ratio:9/16;height:auto;max-height:410px;border:0;border-radius:6px;background:#102a43;box-shadow:0 8px 24px rgba(16,42,67,.16)}
 @media(max-width:760px){.home-icf-video{min-height:0;margin:-24px -20px 20px;padding:16px 12px;width:calc(100% + 40px)}.home-icf-video iframe{width:min(100%,280px);max-height:none}}
