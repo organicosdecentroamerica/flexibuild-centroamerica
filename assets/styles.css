@@ -765,3 +765,12 @@ dialog.gallery-lightbox::backdrop{background:rgba(5,14,24,.88)}
 .contact-form .iti__selected-country-primary{display:flex;align-items:center;height:100%}
 .contact-form .iti__flag{flex-shrink:0}
 @media(max-width:760px){.contact-form-wrap{padding:22px}}
+
+
+/* Technical library: identify downloadable PDF files while retaining simple text-link rows. */
+.pdf-download-list{list-style:none;margin:14px 0 18px;padding:0;display:grid;gap:0}
+.pdf-download-list li{display:flex;align-items:flex-start;gap:10px;padding:11px 2px;border-bottom:1px solid var(--line);line-height:1.5}
+.pdf-file-type{flex:0 0 auto;display:inline-block;margin-top:1px;padding:2px 6px;border:1px solid #b8c5cf;border-radius:3px;color:#9b2c2c;background:#fff;font-size:.68rem;font-weight:800;letter-spacing:.04em;line-height:1.4}
+.pdf-download-list a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.pdf-download-list a:hover{color:var(--orange)}
+@media(max-width:600px){.pdf-download-list li{gap:8px;padding:10px 0}.pdf-download-list a{overflow-wrap:anywhere}}
