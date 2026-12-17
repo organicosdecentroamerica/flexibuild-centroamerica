@@ -774,3 +774,15 @@ dialog.gallery-lightbox::backdrop{background:rgba(5,14,24,.88)}
 .pdf-download-list a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .pdf-download-list a:hover{color:var(--orange)}
 @media(max-width:600px){.pdf-download-list li{gap:8px;padding:10px 0}.pdf-download-list a{overflow-wrap:anywhere}}
+
+
+/* FlexiBuild — clearly identified technical PDF resources (bilingual, responsive) */
+.pdf-download-list{display:grid;gap:10px;margin:16px 0 22px}
+.pdf-download-list li{display:flex;align-items:center;gap:13px;padding:14px 16px;border:1px solid #d5dfe6;border-left:4px solid #b83232;border-radius:6px;background:#f7f9fb;line-height:1.4}
+.pdf-file-type{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:43px;margin:0;padding:7px 8px;border:0;border-radius:4px;background:#a92d35;color:#fff;font-size:.74rem;font-weight:850;letter-spacing:.05em;line-height:1}
+.pdf-download-list a{display:block;flex:1;min-width:0;color:var(--navy);font-weight:600;text-decoration:none}
+.pdf-download-list a:hover{color:var(--orange);text-decoration:underline;text-underline-offset:3px}
+.pdf-link-copy{display:flex;flex-direction:column;gap:4px}
+.pdf-link-copy strong{font-size:.94rem;line-height:1.4}
+.pdf-link-copy small{color:var(--muted);font-size:.76rem;font-weight:650;letter-spacing:.01em}
+@media(max-width:600px){.pdf-download-list li{align-items:flex-start;gap:10px;padding:12px}.pdf-file-type{min-width:40px}.pdf-link-copy strong{font-size:.9rem}.pdf-link-copy small{font-size:.73rem}}
