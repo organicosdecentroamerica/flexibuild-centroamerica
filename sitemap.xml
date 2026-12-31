@@ -109,4 +109,9 @@
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/politica-privacidad.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/privacy-policy.html"/>
   </url>
+  <url>
+    <loc>https://www.flexibuild.site/en/galleries.html</loc>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/galerias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/galleries.html"/>
+  </url>
 </urlset>
