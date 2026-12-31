@@ -19,15 +19,11 @@
     <loc>https://www.flexibuild.site/galerias.html</loc>
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/galerias.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/galleries.html"/>
-    <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/galerias.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/galleries.html" />
   </url>
 <url>
     <loc>https://www.flexibuild.site/nosotros.html</loc>
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/nosotros.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/about-us.html"/>
-    <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/nosotros.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/about-us.html" />
   </url>
 <url><loc>https://www.flexibuild.site/contacto.html</loc>
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/contacto.html" />
@@ -36,8 +32,7 @@
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/blog.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/news-and-updates.html" /></url>
 <url><loc>https://www.flexibuild.site/novedades.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.flexibuild.site/novedades.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/news-and-updates.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.flexibuild.site/novedades.html"/>
-    <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/novedades.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/news-and-updates.html" /></url>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/novedades.html" /></url>
 <url><loc>https://www.flexibuild.site/guia-construccion-modular-nicaragua.html</loc></url>
 <url><loc>https://www.flexibuild.site/que-es-icf-better-block.html</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/que-es-icf-better-block.html" />
@@ -54,7 +49,6 @@
 <url><loc>https://www.flexibuild.site/en/index.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/index.html"/><xhtml:link rel="alternate" hreflang="es" href="https://www.flexibuild.site/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.flexibuild.site/"/></url>
 <url><loc>https://www.flexibuild.site/en/for-expats-central-america.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://www.flexibuild.site/en/icf-construction-nicaragua.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/icf-construction-nicaragua.html"/><xhtml:link rel="alternate" hreflang="es" href="https://www.flexibuild.site/icf.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.flexibuild.site/icf.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/icf-construction-nicaragua.html" />
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/que-es-icf-better-block.html" /></url>
 <url><loc>https://www.flexibuild.site/en/modular-steel-framing.html</loc><lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/modular-steel-framing.html" />
@@ -89,7 +83,6 @@
 <url><loc>https://www.flexibuild.site/en/digital-newspaper.html</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/digital-newspaper.html"/><xhtml:link rel="alternate" hreflang="es" href="https://www.flexibuild.site/periodico-digital.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.flexibuild.site/periodico-digital.html"/></url>
 <url><loc>https://www.flexibuild.site/en/issue-01-icf-construction-system.html</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/issue-01-icf-construction-system.html"/><xhtml:link rel="alternate" hreflang="es" href="https://www.flexibuild.site/edicion-01-sistema-constructivo-icf.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.flexibuild.site/edicion-01-sistema-constructivo-icf.html"/></url>
 <url><loc>https://www.flexibuild.site/en/news-and-updates.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/news-and-updates.html"/><xhtml:link rel="alternate" hreflang="es" href="https://www.flexibuild.site/novedades.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.flexibuild.site/novedades.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/news-and-updates.html" />
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/blog.html" /></url>
 <url><loc>https://www.flexibuild.site/assets/documentation/better-block-icf-decking-technical-manual-en.pdf</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://www.flexibuild.site/assets/documentation/better-block-icf-spec-sheet-es.pdf</loc><lastmod>2026-12-02</lastmod></url>
@@ -138,10 +131,6 @@
     <loc>https://www.flexibuild.site/en/galleries.html</loc>
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/galerias.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/galleries.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/galleries.html" />
-    <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/galerias.html" />
   </url>
-  <url><loc>https://www.flexibuild.site/en/about-us.html</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/nosotros.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/about-us.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/about-us.html" />
-    <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/nosotros.html" /></url>
+  <url><loc>https://www.flexibuild.site/en/about-us.html</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/nosotros.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/about-us.html"/></url>
 </urlset>
