@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://www.flexibuild.site/sitemap.xml
+# Country-specific bilingual landing pages are listed in sitemap.xml.
