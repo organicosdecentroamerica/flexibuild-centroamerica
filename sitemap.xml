@@ -114,4 +114,5 @@
     <xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/galerias.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/galleries.html"/>
   </url>
+  <url><loc>https://www.flexibuild.site/en/about-us.html</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://www.flexibuild.site/nosotros.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.flexibuild.site/en/about-us.html"/></url>
 </urlset>
